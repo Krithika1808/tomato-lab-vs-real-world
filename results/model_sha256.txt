@@ -1,0 +1,4 @@
+c0c3f76d93fa3fd6580652a45618618a220fced18babf65774ed169de0432ad5  models/mobilenetv2-12.onnx
+d111689907c06eea7c82e4833ddef758da6453b9d4cf60b7e99ca05c7cbd9c12  models/efficientnet-lite4-11.onnx
+0294e7e88e5b3360de9b0fdc321baf9e6ef18b7f058c4536caae3b9f18ed9ed5  models/densenet-12.onnx
+79102261eb6e5fd7af5d27f41316293e388c5cb691e5d25bfb035c4f64fefe31  models/resnet50-v2-7.onnx

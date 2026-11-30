@@ -1,0 +1,58 @@
+[
+ {
+  "a": "train/Tomato leaf bacterial spot/FS547-4-big.jpg",
+  "la": "Bacterial spot",
+  "b": "train/Tomato Septoria leaf spot/Sept9-300x225.jpg",
+  "lb": "Septoria leaf spot",
+  "sim": 0.981
+ },
+ {
+  "a": "train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg",
+  "la": "Early blight",
+  "b": "train/Tomato Septoria leaf spot/MPC105550.jpg.rendition.largest.550.jpg",
+  "lb": "Septoria leaf spot",
+  "sim": 0.994
+ },
+ {
+  "a": "train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg",
+  "la": "Early blight",
+  "b": "train/Tomato Septoria leaf spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg",
+  "lb": "Septoria leaf spot",
+  "sim": 0.953
+ },
+ {
+  "a": "train/Tomato Early blight leaf/blog_early_blight_628.jpg",
+  "la": "Early blight",
+  "b": "test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg",
+  "lb": "Septoria leaf spot",
+  "sim": 0.964
+ },
+ {
+  "a": "train/Tomato Early blight leaf/p1020084s.jpg",
+  "la": "Early blight",
+  "b": "train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg",
+  "lb": "Late blight",
+  "sim": 0.997
+ },
+ {
+  "a": "train/Tomato mold leaf/tylc.jpg",
+  "la": "Leaf mould",
+  "b": "train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease.jpg",
+  "lb": "Yellow leaf curl virus",
+  "sim": 1.0
+ },
+ {
+  "a": "train/Tomato Septoria leaf spot/tomato_V8.jpg",
+  "la": "Septoria leaf spot",
+  "b": "test/Tomato leaf bacterial spot/tomato_V8.jpg",
+  "lb": "Bacterial spot",
+  "sim": 1.0
+ },
+ {
+  "a": "train/Tomato leaf yellow virus/Tomato2.jpg",
+  "la": "Yellow leaf curl virus",
+  "b": "train/Tomato leaf mosaic virus/ab40cce958c60d8b6e0ec2e4fdb8f526.jpg",
+  "lb": "Mosaic virus",
+  "sim": 0.985
+ }
+]

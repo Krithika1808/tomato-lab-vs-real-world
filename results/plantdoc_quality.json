@@ -1,0 +1,154 @@
+{
+ "n": 746,
+ "exact_dup": 3,
+ "near_dup_pairs": 27,
+ "near_dup_label_conflict": 8,
+ "near_examples": [
+  [
+   "plantdoc/train/Tomato leaf bacterial spot/BCH%20medium%20thumbnail%20for%20upload%20%2814%29.jpg",
+   "plantdoc/train/Tomato leaf bacterial spot/BCH%20small%20thumbnail%20for%20upload%20%2814%29.jpg",
+   0.9593576192855835,
+   "Bacterial spot",
+   "Bacterial spot"
+  ],
+  [
+   "plantdoc/train/Tomato leaf bacterial spot/FS547-4-big.jpg",
+   "plantdoc/train/Tomato Septoria leaf spot/Sept9-300x225.jpg",
+   0.9813793897628784,
+   "Bacterial spot",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg",
+   "plantdoc/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg",
+   0.9894386529922485,
+   "Bacterial spot",
+   "Bacterial spot"
+  ],
+  [
+   "plantdoc/train/Tomato Early blight leaf/EBTomato.jpg",
+   "plantdoc/train/Tomato Early blight leaf/tomatoblight.jpg",
+   0.9803647994995117,
+   "Early blight",
+   "Early blight"
+  ],
+  [
+   "plantdoc/train/Tomato Early blight leaf/Early-bligh_t.jpg",
+   "plantdoc/train/Tomato Early blight leaf/Early-blight.jpg",
+   0.9858330488204956,
+   "Early blight",
+   "Early blight"
+  ],
+  [
+   "plantdoc/train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg",
+   "plantdoc/train/Tomato Septoria leaf spot/MPC105550.jpg.rendition.largest.550.jpg",
+   0.9936968088150024,
+   "Early blight",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg",
+   "plantdoc/train/Tomato Septoria leaf spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg",
+   0.953281044960022,
+   "Early blight",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Early blight leaf/blog_early_blight_628.jpg",
+   "plantdoc/test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg",
+   0.963567316532135,
+   "Early blight",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Early blight leaf/p1020084s.jpg",
+   "plantdoc/train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg",
+   0.9972715973854065,
+   "Early blight",
+   "Late blight"
+  ],
+  [
+   "plantdoc/train/Tomato leaf late blight/20150619d.jpg",
+   "plantdoc/train/Tomato leaf late blight/IMG_5360.jpg",
+   0.9999999403953552,
+   "Late blight",
+   "Late blight"
+  ],
+  [
+   "plantdoc/train/Tomato leaf late blight/924977LateBlightLeaf.jpg",
+   "plantdoc/train/Tomato leaf late blight/LateBlightLeaf.jpg",
+   0.9959187507629395,
+   "Late blight",
+   "Late blight"
+  ],
+  [
+   "plantdoc/train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg",
+   "plantdoc/train/Tomato leaf late blight/symptoms_of_late_blight.jpg2__0.jpg",
+   0.9584435224533081,
+   "Late blight",
+   "Late blight"
+  ],
+  [
+   "plantdoc/train/Tomato leaf late blight/late_blight1.jpg",
+   "plantdoc/test/Tomato leaf late blight/18c.jpg",
+   0.9777335524559021,
+   "Late blight",
+   "Late blight"
+  ],
+  [
+   "plantdoc/train/Tomato mold leaf/tylc.jpg",
+   "plantdoc/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-disease.jpg",
+   0.9999999403953552,
+   "Leaf mould",
+   "Yellow leaf curl virus"
+  ],
+  [
+   "plantdoc/train/Tomato Septoria leaf spot/5c77186a4ea326e5495c9d03cd89ce16.jpg",
+   "plantdoc/train/Tomato Septoria leaf spot/eb56b488e349c2de423ab6afbcc4bd5b.jpg",
+   0.9551690816879272,
+   "Septoria leaf spot",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Septoria leaf spot/Septoria-Tomato.jpg",
+   "plantdoc/train/Tomato Septoria leaf spot/tomatofactsheet.png.png",
+   0.9746983051300049,
+   "Septoria leaf spot",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Septoria leaf spot/confused-early-blight-septoria-zoom.jpg",
+   "plantdoc/train/Tomato Septoria leaf spot/septoria-leafspot-on-tomato-leaf-rp-c.jpg",
+   0.969322681427002,
+   "Septoria leaf spot",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg",
+   "plantdoc/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg",
+   0.9999996423721313,
+   "Septoria leaf spot",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Septoria leaf spot/gray-leaf-spot.jpg",
+   "plantdoc/train/Tomato Septoria leaf spot/xgray-leaf-spot.jpg.pagespeed.ic.ltF8KfKtQ1.jpg",
+   1.000000238418579,
+   "Septoria leaf spot",
+   "Septoria leaf spot"
+  ],
+  [
+   "plantdoc/train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot-1.jpg",
+   "plantdoc/test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg",
+   0.9661917686462402,
+   "Septoria leaf spot",
+   "Septoria leaf spot"
+  ]
+ ],
+ "short_side_min": 69,
+ "short_side_median": 520.0,
+ "short_lt_100": 2,
+ "cross_max_sim_max": 0.8524524569511414,
+ "cross_ge_095": 0,
+ "sim_p99": 0.7943402528762817
+}

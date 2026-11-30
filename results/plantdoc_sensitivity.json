@@ -1,0 +1,40 @@
+{
+ "near_pairs": 27,
+ "conflict_pairs": 8,
+ "same_label_pairs": 19,
+ "dropped": 34,
+ "conflict_classes": {
+  "Early blight / Septoria leaf spot": 3,
+  "Bacterial spot / Septoria leaf spot": 1,
+  "Early blight / Late blight": 1,
+  "Leaf mould / Yellow leaf curl virus": 1,
+  "Septoria leaf spot / Bacterial spot": 1,
+  "Yellow leaf curl virus / Mosaic virus": 1
+ },
+ "sens": [
+  {
+   "model": "MobileNetV2",
+   "acc_all": 0.23324396782841822,
+   "acc_dedup": 0.22893258426966293,
+   "n_dedup": 712
+  },
+  {
+   "model": "EfficientNet-Lite4",
+   "acc_all": 0.2613941018766756,
+   "acc_dedup": 0.25280898876404495,
+   "n_dedup": 712
+  },
+  {
+   "model": "DenseNet-121",
+   "acc_all": 0.25067024128686327,
+   "acc_dedup": 0.24719101123595505,
+   "n_dedup": 712
+  },
+  {
+   "model": "ResNet-50 v2",
+   "acc_all": 0.2546916890080429,
+   "acc_dedup": 0.2542134831460674,
+   "n_dedup": 712
+  }
+ ]
+}
