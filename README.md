@@ -1,4 +1,4 @@
-# Laboratory versus real-world performance of deep learning models for tomato leaf disease identification
+# Comparative evaluation of deep learning models for tomato leaf disease identification under laboratory and real-world conditions
 
 Code and results for: *Comparative evaluation of deep learning models for tomato (Solanum lycopersicum L.) leaf disease identification under laboratory and real-world conditions* (Plant Science Today, under review).
 
